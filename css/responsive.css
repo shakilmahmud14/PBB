@@ -1,0 +1,373 @@
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+
+	.single-package.best-package {
+		width: 325px;
+	}
+
+.title {
+	font-size: 45px;
+}
+
+
+.item-1 .contains-content p {
+	padding-right: 0;
+}
+
+.single-contains .icon {
+	width: 80px;
+}
+.package-area {
+	max-width: 970px;
+}
+.single-package {
+	max-width: 330px;
+}
+
+
+    
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+
+
+.title {
+	font-size: 45px;
+}
+
+
+.benefit-list-wp {
+	grid-template-columns: repeat(1, 1fr);
+}
+
+.item-1 .contains-content p {
+	padding-right: 0;
+}
+
+
+.contains-list-wp {
+	flex-direction: column;
+	width: 500px;
+}
+
+.routine-area .container {
+	padding-inline: 20px;
+}
+
+
+.guarantee-img {
+	position: unset;
+	text-align: center;
+}
+.single-package {
+	width: 100%;
+}
+
+.single-package.best-package {
+	position: unset;
+	width: 377px;
+	max-width: 100%;
+	transform: unset;
+}
+
+.package-area {
+	flex-direction: column;
+	gap: 25px;
+}
+
+
+
+
+    
+}
+
+/*
+====================================
+Small Screen - Mobile
+====================================
+*/
+
+@media screen and (max-width: 767px) {
+
+
+
+.title {
+	font-size: 32px;
+    line-height: 109.375%;
+}
+
+/* header area  */
+
+.header-area {
+	padding: 25px 20px;
+}
+
+.header-wrapper h4 {
+	font-size: 23px;
+	line-height: 130.435%;
+}
+
+/* hero area  */
+
+.hero-middle-card {
+	flex-direction: column;
+}
+
+.hero-area {
+	padding: 25px 20px;
+}
+
+.hero-image img {
+	min-height: 364px;
+}
+.hero-middle-content ul {
+	gap: 44.5px;
+	padding-left: 30px;
+}
+
+
+/* why work bioboost  */
+
+.whyWork-bioboost-area {
+	padding: 25px 20px;
+}
+
+.cause-area {
+	padding: 25px 20px;
+}
+
+
+/* constipation area  */
+
+.constipation-area {
+	padding: 25px 20px;
+	overflow: hidden;
+}
+.constipation-wrapper h2 br {
+	display: none;
+}
+
+.competitor-image-mobile {
+    display: block;
+    width: 435px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.constipation-competitor {
+	display: none;
+}
+
+.constipation-midde-card {
+	flex-direction: column;
+}
+.middle-right img {
+	max-width: 237px;
+}
+.competitor-image-mobile img {
+	height: 298px;
+}
+
+
+
+
+.ingredients-area {
+	padding: 25px 20px;
+}
+.ingredient-row {
+	flex-direction: column;
+	width: 100%;
+}
+.single-ingredient h4 {
+	word-break: unset;
+}
+
+.ingredient-image img {
+	min-height: 88px;
+}
+.xos-pera {
+	gap: 35px;
+}
+
+.work-break {
+	word-break: break-all !important;
+}
+.ingredients-pera-1 {
+	gap: 30px;
+	padding-right: 30px;
+}
+.ingredients-top h2 {
+	font-size: 31px;
+}
+
+
+/* trusted area  */
+
+.trusted-area {
+	padding: 25px 18px;
+}
+.single-trusted-item {
+	flex-direction: column;
+	gap: 14px;
+}
+.item-1 .truster-image {
+	padding-top: 0;
+	padding-bottom: 0;
+	margin-bottom: -5px;
+}
+
+.trusted-content-card h2 br {
+	display: none;
+}
+.trusted-top {
+	gap: 0;
+}
+
+/* benefit area  */
+
+.benefit-list-wp {
+	grid-template-columns: repeat(1, 1fr);
+	gap: 25px;
+}
+
+.benefit-area {
+	padding: 25px 20px;
+}
+.benefit-title {
+	padding-inline: 0;
+	white-space: nowrap;
+}
+
+.benefit-content {
+	flex-direction: column;
+	gap: 10px;
+}
+.benefit-top h2 {
+	line-height: 109.375%;
+}
+
+.item-7 .benefit-des {
+	max-width: 320px;
+}
+
+
+.routine-top {
+	padding: 25px 27px;
+}
+
+.routine-area .container {
+	padding-inline: 20px;
+}
+
+.routine-middel-card {
+	flex-direction: column;
+}
+.routine-supplement-img {
+	padding: 0;
+	padding-left: 17px;
+}
+.contains-list-wp {
+	flex-direction: column;
+}
+.single-contains {
+	flex-direction: column;
+	align-items: center;
+}
+
+
+.routine-top h2 {
+	line-height: 109%;
+}
+.routine-supplement-img img {
+	height: 244px;
+	width: 311px;
+}
+
+.guarantee-area {
+	padding: 25px 20px;
+}
+
+
+.guarantee-area {
+	padding: 25px 20px;
+}
+
+.guarantee-img {
+	position: unset;
+	text-align: center;
+	margin-top: -40px;
+	padding-top: 25px;
+	height: 195px;
+}
+
+
+
+
+.guarantee-img {
+	position: unset;
+	text-align: center;
+}
+.single-package {
+	width: 100%;
+}
+
+.single-package.best-package {
+	position: unset;
+	width: 377px;
+	max-width: 100%;
+	transform: unset;
+}
+
+.package-area {
+	flex-direction: column;
+	gap: 25px;
+}
+.dicount-content-card {
+	flex-direction: column;
+	align-items: center;
+}
+
+.discount-title-box {
+	padding: 25px 20px;
+	background: #009CD5;
+}
+
+.best-package  .bottle-image {
+	padding: 10px 18px 11px 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    .footer-area {
+        padding: 40px 20px;
+    }
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+
+@media screen and (max-width: 576px) {}

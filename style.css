@@ -1,0 +1,1229 @@
+/*
+========================
+GOBAL CSS START
+========================
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :root {
+        scroll-behavior: smooth;
+    }
+}
+
+body {
+    margin: 0;
+    font-family: "Lato", sans-serif;
+    background: #fff;
+    color: #333;
+    font-size: 23px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130.435%;
+}
+
+
+
+:root {
+    --font-montserrat: "Montserrat", sans-serif;
+    --font-nunito: "Nunito Sans", sans-serif;
+    --selection-bg: #0078d7;
+    --selection-color: #fff;
+}
+
+html,
+body,
+header,
+footer,
+main,
+nav,
+section,
+div,
+menu,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+strong,
+i,
+ol,
+ul,
+li,
+form,
+label,
+button {
+    margin: 0;
+    padding: 0;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+button:focus,
+a:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.2s all ease;
+    -webkit-transition: 0.2s all ease;
+    -moz-transition: 0.2s all ease;
+}
+
+a:visited,
+a:hover,
+a:active {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+    color: var(--selection-color);
+    background: var(--selection-bg);
+}
+
+::-webkit-selection {
+    color: var(--selection-color);
+    background: var(--selection-bg);
+}
+
+::-moz-selection {
+    color: var(--selection-color);
+    background: var(--selection-bg);
+}
+
+/*===============
+ GOBAL CSS END  
+ ============== */
+
+ .container {
+    max-width: 980px;
+    margin-inline: auto;
+    width: 100%;
+ }
+
+
+/* header area start hare  */
+
+.header-area {
+   padding: 25px 30px;
+   background: url(images/header-bg.png) no-repeat;
+   background-size: cover;
+   background-position: center;
+   color: #fff;
+}
+
+.header-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.header-wrapper h2 {
+    color: #fff;
+}
+.header-wrapper h4 {
+    color: #FFF;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 109.375%; 
+}
+
+
+/* header are style end hare  */
+
+/* hero area style start hare  */
+
+
+.hero-area {
+    padding: 25px 30px;
+}
+
+.title {
+    color: #404041;
+    text-align: center;
+    font-family: var(--font-montserrat);
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 120%; 
+}
+
+.hero-container {
+    max-width: 980px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+.hero-container .title {
+    color: #FF7F00;
+}
+
+.hero-middle-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 469px;
+}
+
+.hero-middle-content {
+    flex: 1;
+}
+.hero-middle-content ul {
+    padding-left: 25px;
+    list-style: disc;
+    gap: 29.5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-container h4 {
+    color: #404041;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 93.75%;
+}
+
+.braning-slider-area {
+	max-width: 832px;
+	margin-inline: auto;
+	width: 100%;
+}
+
+/*========= hero area end hare ======= */
+
+/*========= why work bioboost area style start hare ======= */
+
+.whyWork-bioboost-area {
+    padding: 25px 30px;
+}
+
+.whyWork-bioboost-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.whyWork-bioboost-wrapper h2 {
+    border-radius: 10px;
+    background: #009CD5;
+    color: #fff;
+}
+
+.bioboost-pera {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/*=========== why work bioboost area style end hare ======= */
+
+/*================= cause area style start hare ========= */
+
+.cause-area {
+    padding: 25px 30px;
+    background: #E0EEF2;
+}
+.cause-container {
+    max-width: 1020px;
+    margin-inline: auto;
+}
+
+.cause-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.single-cause-item {
+    display: flex;
+    padding: 10px 20px;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+    border-radius: 20px;
+    background: #FFF;
+    box-shadow: 2px 4px 8.4px 0 rgba(0, 0, 0, 0.25);
+}
+
+
+.single-cause-item h4 {
+    display: inline-flex;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    background: #009CD5;
+    margin-inline: auto;
+    color: #FFF;
+    text-align: center;
+    font-family: var(--font-montserrat);
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 109.375%; 
+}
+
+.cause-btm-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+.cause-btm-card p {
+    color: #004490;
+    font-weight: 700;
+    text-align: center;
+    line-height: 152.174%;
+}
+
+
+/*=========== cause area end hare ======== */
+
+/*====== constipation area style start hare ===== */
+
+.constipation-area {
+    padding: 25px 30px;
+}
+.constipation-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.constipation-wrapper h2 {
+    color: #FF7F00;
+}
+.constipation-pera {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.constipation-midde-card {
+    display: flex;
+    gap: 25px;
+}
+
+.constipation-midde-card .middle-left {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+    max-width: 534px;
+}
+
+.constipation-midde-card .middle-left h4 {
+    color: #404041;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 109.375%;
+}
+
+.constipation-midde-card .middle-left ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    list-style: disc;
+    padding-left: 28px;
+}
+.middle-left ul li {
+    font-weight: 900;
+}
+
+.constipation-midde-card .middle-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    max-width: 421px;
+}
+
+.constipation-competitor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 25px;
+}
+.constipation-competitor img {
+    max-width: 1184px;
+    width: 100%;
+}
+
+.competitor-image-mobile {
+    display: none;
+}
+
+/*========== constipation area style end hare ========= */
+
+/*========= ingrediants area style start hare ======== */
+
+.ingredients-area {
+    padding: 25px 30px;
+    background: url(images/ingredient-bg.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.ingredients-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.ingredients-top {
+    max-width: 702px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+}
+
+.ingredients-top .sucess-rate {
+    display: flex;
+    padding: 10px 0;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    background: #FF7F00;
+}
+
+.ingredients-top h2 {
+    color: #fff;
+}
+
+.ingredients-pera-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-right: 20px;
+    margin-top: 10px;
+}
+
+.xos-wrapper {
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    border-radius: 10px;
+    background: #FFF;
+    width: 100%;
+    color: #333;
+}
+.xos-wrapper h3 {
+    color: #373737;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 109.375%;
+}
+
+.xos-pera {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+.xos-pera p strong {
+    color: #004490;
+}
+.xos-pera ul {
+    list-style: disc;
+    padding-left: 30px;
+}
+
+.ingredient-image img {
+    border-radius: 12px;
+}
+.ingredient-image {
+	display: flex;
+}
+
+.ingredient-row {
+    display: flex;
+    gap: 15px;
+}
+
+.single-ingredient {
+    display: flex;
+    padding: 10px 20px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    border-radius: 10px;
+    background: #FFF;
+    color: #404041;
+    flex: 1;
+}
+
+.single-ingredient h4 {
+    color: #373737;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 109.375%; 
+    word-break: break-all;
+}
+
+.bioboost-ingredient-area {
+    padding: 25px 20px;
+    background: #FEF7E9;
+}
+
+.bioboost-ingredient-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bioboost-ingredient-image img {
+    width: 100%;
+    max-width: 900px;
+}
+
+/*=========== ingredient area style end hare ===== */
+
+/*======== trusted area style start hare  =========*/
+
+.trusted-area {
+    padding: 25px 30px;
+}
+
+.trusted-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.trusted-top h2 {
+    color: #009CD5;
+}
+
+.title.title-2 {
+    display: inline-flex;
+    padding: 5px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    background: #009CD5;
+    color: #fff;
+}
+
+.trusted-top {
+	max-width: 894px;
+	margin-inline: auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+    gap: 10px;
+}
+
+.single-trusted-item {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    gap: 25px;
+    border-radius: 10px;
+    background: #FFF;
+    box-shadow: 4px 4px 14.2px 0 rgba(0, 0, 0, 0.25);
+    width: 100%;
+}
+
+
+.trusted-content-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+
+
+.trusted-content-card h2 {
+    color: #404041;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 109.375%;
+    max-width: 483px;
+}
+
+.truster-info p {
+    text-align: right;
+    color: #009CD5;
+    font-weight: 700;
+}
+
+.item-1 .trusted-content-card {
+    gap: 25px;
+}
+
+.item-1 .truster-image {
+	padding-top: 18px;
+	padding-bottom: 19px;
+}
+.trusted-pera {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+.truster-image {
+	display: flex;
+}
+
+/*============== trusted area style end hare ============= */
+/*============= benefit area style start hare =========== */
+
+.benefit-area {
+    padding: 25px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background: url(images/benefit-bg.png) no-repeat;
+    background-size: cover;
+}
+
+.benefit-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+.benefit-top h2 {
+    max-width: 520px;
+    padding: 10px !important;
+    line-height: 100%;
+}
+
+.benefit-pera {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.benefit-list-wp {
+    max-width: 1212px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 38px;
+    width: 100%;
+}
+
+.benefit-title {
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px 10px 0 0;
+    background: #FF8000;
+    color: #FFF;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 93.75%;
+    max-height: 50px;
+}
+
+.benefit-content {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    gap: 10px;
+    border-radius: 0 0 10px 10px;
+    background: #FFF;
+}
+.benefit-content .benefit-des {
+    flex: 1;
+    text-align: center;
+}
+ 
+.single-benefit-item {
+	box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.25);
+	border-radius: 10px;
+}
+
+.benefit-image {
+	display: flex;
+}
+
+/*========== benefit area end hare =============*/
+
+/*========= routine area style start hare ========= */
+
+.routine-area {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.routine-top {
+    display: flex;
+    padding: 25px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: #FF8000;
+    color: #fff;
+}
+.routine-top h2 {
+    max-width: 920px;
+    line-height: 100%;
+    color: #fff;
+    margin-inline: auto;
+    font-family: "Lato", sans-serif;
+}
+
+.routine-middel-card {
+    display: flex;
+    padding: 15px;
+    align-items: center;
+    gap: 21px;
+    border-radius: 0 0 10px 10px;
+    background: #FFF;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.25);
+    width: 100%;
+}
+
+.routine-middle-pera {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.routine-supplement-img {
+	display: flex;
+	flex: 1;
+	max-width: 390px;
+	padding-top: 19px;
+	padding-bottom: 14px;
+}
+
+.contains-block {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 1248px;
+    margin-inline: auto;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 25px;
+    padding-inline: 20px;
+}
+
+
+.contains-list-wp {
+    display: flex;
+    gap: 25px;
+}
+
+.single-contains {
+	display: flex;
+	align-items: start;
+	gap: 14px;
+}
+
+.single-contains .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 3px 3px 30.4px 0 rgba(0, 0, 0, 0.30);
+}
+.contains-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contains-content h4 {
+    color: #004490;
+    font-size: 23px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 130.435%;
+    text-transform: uppercase;
+}
+
+.item-1 .contains-content {
+    max-width: 277px;
+}
+.item-1 .contains-content p {
+    padding-right: 24px;
+}
+.item-2 .contains-content {
+    max-width: 260px;
+}
+
+.item-3 .contains-content {
+    max-width: 243px;
+}
+
+.contains-content p {
+    font-weight: 700;
+}
+
+
+/*=========== contains area style end hare ======= */
+
+/*========= guaranteee area stye start hare ======= */
+
+.guarantee-area {
+    padding: 25px 30px;
+    background: url(images/guarantee.png) no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.guarantee-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+.guarantee-top .title-2 {
+	padding-block: 10px;
+}
+.guarantee-pera {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+	position: relative;
+	z-index: 2;
+}
+
+.guarantee-img {
+	position: absolute;
+	right: 0;
+}
+
+.guarantee-img {
+	position: absolute;
+	right: -30px;
+	top: 230px;
+	z-index: -1;
+}
+
+/*=========== guarantee area end hare ========= */
+/*======== discount area style start hare ======== */
+
+
+.discount-title-box {
+    padding: 25px 30px;
+    background: #009CD5;
+}
+
+.discount-title-box .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.discount-title-box .title {
+    color: #fff;
+}
+.discount-title-box .title-2 {
+    background: #fff;
+    color: #009CD5;
+}
+
+
+.discount-main-wrapper {
+    padding: 25px 20px;
+}
+
+.discount-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.dicount-content-card {
+    display: flex;
+    gap: 19px;
+}
+
+.discount-pera-1 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.discount-image {
+    display: flex;
+    padding: 14px 13px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.discount-image img {
+    box-shadow: 2px 2px 9.7px 0 rgba(0, 0, 0, 0.25);
+    border-radius: 11px;
+}
+
+.use-bioboost-wp {
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    gap: 19px;
+    border: 3px dashed #75A25E;
+    background: #E9FFDE;
+}
+.use-bioboost-wp h4 {
+    color: #5E844A;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 93.75%;
+}
+
+.use-bioboost-wp ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.use-bioboost-wp ul li {
+    display: flex;
+    align-items: start;
+    gap: 5px;
+}
+
+.use-bioboost-wp ul li span {
+    flex: 1;
+}
+
+.discount-pera-2 {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+
+.package-area {
+    padding-top: 40px;
+    max-width: 1078px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+}
+
+.single-package {
+    max-width: 377px;
+    box-shadow: 2px 2px 9px 0 rgba(0, 0, 0, 0.14);
+    flex: 1;
+}
+.package-title {
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: #F7F7F7;
+    color: #404041;
+    text-align: center;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 109.375%;
+    text-transform: uppercase;
+}
+
+.package-main-box {
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+
+.option-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2px;
+}
+.package-price {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+.package-price h2 {
+    color: #2872AF;
+    text-align: center;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 100%; 
+    text-transform: capitalize;
+}
+.package-price span {
+    color: #357BB4;
+    font-size: 23px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 152.174%; 
+}
+
+.cart-btn {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 55px;
+    border: 2px solid #75A25E;
+    color: #75A25E;
+    text-align: center;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 116.667%;
+    text-transform: capitalize;
+    background: #fff;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.cart-btn:hover {
+    background: #75A25E;
+    color: #fff;
+}
+
+.guarantee-text {
+    color: #404041;
+    text-align: center;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    text-transform: capitalize;
+}
+
+.best-package .package-title {
+    background: #75A25E;
+    color: #fff;
+}
+
+
+.best-package .package-main-box {
+    background: #E9FFDE;
+}
+
+.best-package .cart-btn {
+    background: #75A25E;
+    color: #fff;
+}
+.best-package .cart-btn:hover {
+    opacity: 0.9;
+}
+
+.single-package.best-package {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 364px;
+	transform: translate(-50%, -50%);
+}
+
+
+/*============= discount area end hare ========== */
+/*============ faq area style start here ========== */
+
+.faq-area {
+    background: #F5F5F5;
+    padding: 25px 20px;
+}
+
+.faq-container {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-inline: auto;
+    flex-direction: column;
+}
+.faq-header {
+	display: flex;
+	align-items: center;
+	border-radius: 10px;
+	background: #009CD5;
+	padding: 10px;
+	justify-content: space-between;
+	cursor: pointer;
+	gap: 15px;
+}
+
+.faq-header h4 {
+    color: #FFF;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 109.375%;
+    flex: 1;
+}
+
+.arrow-icon {
+	transform: rotate(180deg);
+    transition: 0.3s;
+} 
+.faq-content {
+	display: none;
+	border-radius: 0 0 10px 10px;
+	background: #FFF;
+	padding: 10px;
+}
+.faq-wrapper {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 25px;
+}
+
+
+.single-faq-item.active .arrow-icon {
+    transform: rotate(0);
+}
+
+.single-faq-item.active .faq-header {
+    border-radius: 10px 10px 0 0;
+}
+
+.single-faq-item {
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.30);
+    border-radius: 10px;
+}
+
+
+.faq-ans-pera {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*============ footer area start hare ========= */
+
+.footer-area {
+    padding: 40px 30px;
+    background: #373737;
+    color: #fff;
+}
+
+.footer-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 29px;
+    max-width: 730px;
+    margin-inline: auto;
+}
+
+.footer-wrapper ul {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.footer-wrapper ul li {
+    color: #FFF;
+    font-family: var(--font-nunito);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 166.667%;
+}
+
+.footer-wrapper ul li a {
+    text-decoration: underline;
+}
+
+.footer-pera {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-pera {
+    color: #FFF;
+    font-family: var(--font-nunito);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.footer-pera p {
+    text-align: center;
+    line-height: 166.667%;
+}
+
+.logo {
+    display: flex;
+}
